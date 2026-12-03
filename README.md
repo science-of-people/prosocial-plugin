@@ -1,31 +1,27 @@
 # ProSocial
 
-ProSocial helps you improve your relationships with the people around you, and
-learn about yourself along the way.
+ProSocial brings Science of People's behavioral research and your personal People Skills Index into Claude—so every message, meeting, and hard conversation lands the way you intend.
 
-- **Take the People Skills Index (PSI) free, right in the chat.** Five short
-  sections show how you read people, how you sound, how you write, and how you
-  see yourself. The ProSocial panel runs each section while Claude guides you
-  through it and then through every result.
-- **Get help tailored to how you come across.** With your PSI complete, Claude
-  uses your profile to prepare you for a hard conversation, rework a message
-  before you send it, or get ready to meet someone new.
-- **Write in your own voice.** If you approve an AI Writing Fingerprint in
-  ProSocial, Claude can draft as you.
+- **Take the People Skills Index (PSI) free, right in the chat.** Five short sections measure how you read people, sound, write, and see yourself. The ProSocial panel runs each section while Claude guides you through every result.
+- **Score and rewrite messages in your own voice.** Check any email, Slack message, or note on Warmth & Competence with an interactive 2×2 matrix card, spot subtle cues like hedging or buried asks, and rewrite it in your authentic voice with Write Like Me.
+- **Audit first impressions and prep for meetings.** Run a 7-second First-Impression Twin audit on your bio, website, or pitch opener, or build an ethical Pre-Meeting Counterpart Brief from public bios before an interview, pitch, or client call.
+- **Tap Science of People tactics and 3,765 conversation starters.** Pull bounded research tactics for tricky moments, grab tailored conversation starters across 19 situations, and try guilt-free Living Behavioral Lab micro-experiments with community findings.
+- **Stay in sync with your practice and goals.** Sync active People Skills goals with Dale, jump straight to matching voice roleplays and skill packs, find live People Coach Charisma Dojos, or browse Certified People Coaches.
 
 The PSI measures trainable people skills, not personality.
 
 ## Try asking
 
-- Help me take my People Skills Index.
-- Use my ProSocial profile to prepare me for a hard conversation with my manager.
-- Rewrite this message so it lands well, using my ProSocial profile.
+- Help me take my free People Skills Index.
+- Check this draft for warmth and competence and rewrite it in my voice.
+- Audit my bio for a strong 7-second first impression.
+- Use my ProSocial profile and Science of People tactics to prep me for a difficult conversation with my manager.
+- I'm heading to a conference mixer tonight—give me 5 conversation starters and a 2-minute Behavioral Lab experiment.
+- What upcoming Charisma Dojos or voice roleplays match my growth edges?
 
 ## What's included
 
-One skill and the ProSocial connector. The
-[technical details](https://github.com/science-of-people/prosocial-plugin/blob/main/docs/technical.md)
-cover the tools, installation, and OAuth.
+One skill (`personalize-with-prosocial`), the authenticated ProSocial MCP server (17 tools, 2 interactive MCP App cards, 4 resources, and 6 workflow prompts). The [technical details](https://github.com/science-of-people/prosocial-plugin/blob/main/docs/technical.md) cover every tool, installation, OAuth, and data controls.
 
 ## Support and policies
 
