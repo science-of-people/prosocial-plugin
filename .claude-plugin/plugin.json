@@ -2,7 +2,7 @@
   "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
   "name": "prosocial",
   "displayName": "ProSocial",
-  "version": "0.3.0",
+  "version": "1.0.1",
   "description": "Take the free People Skills Index, check and rewrite messages for warmth and competence in your voice, audit first impressions, pull Science of People tactics and conversation starters, and sync your communication goals in Claude.",
   "icon": "./assets/prosocial-logo.png",
   "author": {
