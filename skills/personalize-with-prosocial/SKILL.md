@@ -1,6 +1,6 @@
 ---
 name: personalize-with-prosocial
-description: Use ProSocial when the user wants to take or continue their People Skills Index (PSI), check or rewrite a message for warmth and competence or in their own voice, audit a bio/profile/website first impression, prep to meet someone new, pull Science of People tactics or conversation starters, try or log a Behavioral Lab experiment, sync communication goals, or find voice roleplays, Charisma Dojos, or a Certified People Coach.
+description: Use ProSocial when the user wants to take or continue their People Skills Index (PSI), check or rewrite a message for warmth and competence or in their own voice, audit a bio/profile/website first impression, prep to meet someone new, pull Science of People tactics or conversation starters, try or log a Behavioral Lab experiment, sync communication goals, or find voice roleplays or a Certified People Coach.
 ---
 
 # Personalize with ProSocial
@@ -43,11 +43,10 @@ Use `get_my_people_skills_profile` (and `get_my_active_focus` when goals, curren
 - **Icebreakers & networking:** call `get_conversation_starters` with the closest `situation` and optional `query`. Pass `excludeIds` when the user asks for more options so you never repeat starters.
 - **Guilt-free micro-experiments:** call `get_behavioral_lab_experiments` (with `includeFindings: true` when showing community results or research baselines) to suggest a concrete 2-minute real-world experiment matched to their PSI growth edges. When the user reports back what happened, call `log_behavioral_lab_observation` with the exact allowed `outcomeKey`.
 
-## 6. Bridge to Live Practice & Human Coaching
+## 6. Bridge to Practice & Human Coaching
 
 When a conversation is high-stakes or benefits from out-loud rehearsal:
-- Call `recommend_practice_exercise` to surface matching ProSocial voice roleplays, drills, skill packs, live Charisma Dojos, 5-Minute Human Sparring, or self-audit tools (First-Impression Twin, Vibe Check, Peer Mirror).
-- Call `list_upcoming_charisma_dojos` when the user wants live small-group practice with a People Coach.
+- Call `recommend_practice_exercise` to surface matching ProSocial voice roleplays, drills, skill packs, or self-audit tools (First-Impression Twin, Vibe Check, Peer Mirror).
 - Call `find_people_coach` when the user asks for ongoing 1:1 human coaching.
 
 ## 7. Membership Gating & Tone
