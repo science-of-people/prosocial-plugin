@@ -24,7 +24,7 @@
   "interface": {
     "displayName": "ProSocial",
     "shortDescription": "Your research-backed people skills layer",
-    "longDescription": "ProSocial brings Science of People's behavioral research and your calibrated People Skills Index (PSI) right into ChatGPT. Take the five-part PSI right in the chat to see how you read people, sound, write, and come across. Score draft emails, Slack notes, or messages on Warmth & Competence with a visual matrix card, and rewrite them in your own voice. Run a 7-second First-Impression Twin audit on your bio, website, or pitch opener, or build an ethical pre-meeting brief from public bios before an interview or client call. Pull from Science of People's research corpus, browse 3,765 curated conversation starters across 19 situations, try Living Behavioral Lab micro-experiments, sync your active communication goals, and find voice roleplays, live Charisma Dojos, or certified People Coaches when you want to rehearse aloud. The PSI measures trainable people skills, not personality.",
+    "longDescription": "ProSocial brings Science of People's behavioral research and your calibrated People Skills Index (PSI) right into ChatGPT. Take the five-part PSI right in the chat to see how you read people, sound, write, and come across. Score draft emails, Slack notes, or messages on Warmth & Competence with a visual matrix card, and rewrite them in your own voice. Run a 7-second First-Impression Twin audit on your bio, website, or pitch opener, or build an ethical pre-meeting brief from public bios before an interview or client call. Pull from Science of People's research corpus, browse 3,765 curated conversation starters across 19 situations, try Living Behavioral Lab micro-experiments, sync your active communication goals, and find voice roleplays or certified People Coaches when you want to rehearse aloud. The PSI measures trainable people skills, not personality.",
     "developerName": "ProSocial",
     "category": "Productivity",
     "capabilities": [
@@ -32,7 +32,7 @@
       "Warmth & Competence draft checks & rewrites",
       "First-Impression Twin & pre-meeting briefs",
       "Science of People tactics & conversation starters",
-      "Behavioral Lab, live Charisma Dojos & goals sync"
+      "Behavioral Lab & goals sync"
     ],
     "websiteURL": "https://app.tryprosocial.com",
     "supportURL": "https://support.tryprosocial.com",

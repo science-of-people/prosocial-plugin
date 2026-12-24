@@ -26,8 +26,7 @@ The plugin adds one skill, `personalize-with-prosocial`, and connects the authen
 - `get_conversation_starters` — returns up to 20 ranked starters from ProSocial's curated 3,765-starter library across 19 situations (supports `excludeIds`). Read-only and stateless.
 - `get_behavioral_lab_experiments` — lists Living Behavioral Lab micro-experiments (prioritized by PSI growth edges when profile sharing is on) with optional k-anonymous (`N >= 25`) community findings and research baselines.
 - `log_behavioral_lab_observation` — records a closed categorical outcome key for a Behavioral Lab experiment and returns updated `N >= 25` community findings plus research baseline.
-- `recommend_practice_exercise` — recommends up to 3 ProSocial voice roleplays, drills, skill packs, live Charisma Dojos, 5-Minute Human Sparring, or self-audit tools (First-Impression Twin, Vibe Check, Peer Mirror) with direct ProSocial links.
-- `list_upcoming_charisma_dojos` — lists live and upcoming 20-minute small-group People Coach Charisma Dojos with open seat counts and `/practice` RSVP links.
+- `recommend_practice_exercise` — recommends up to 3 ProSocial voice roleplays, drills, skill packs, or self-audit tools (First-Impression Twin, Vibe Check, Peer Mirror) with direct ProSocial links.
 - `find_people_coach` — searches ProSocial's public directory of Certified People Coaches by specialty or keyword.
 
 ## Native MCP Resources & Prompts
