@@ -1,6 +1,6 @@
 {
   "name": "prosocial",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "description": "Bring ProSocial's People Skills Index, Warmth & Competence message checks and in-voice rewrites, First-Impression audits, Science of People tactics, conversation starters, and practice recommendations into ChatGPT and Codex.",
   "author": {
     "name": "ProSocial",
@@ -38,7 +38,6 @@
     "supportURL": "https://support.tryprosocial.com",
     "privacyPolicyURL": "https://tryprosocial.com/privacy/",
     "termsOfServiceURL": "https://tryprosocial.com/terms/",
-    "logo": "./assets/prosocial-logo.png",
     "defaultPrompt": [
       "Does this email sound too cold? Check it and rewrite it in my voice.",
       "What first impression does my LinkedIn bio make?",
