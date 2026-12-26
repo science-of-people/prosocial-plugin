@@ -1,6 +1,6 @@
 {
   "name": "prosocial",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Bring ProSocial's People Skills Index, Warmth & Competence message checks and in-voice rewrites, First-Impression audits, Science of People tactics, conversation starters, and practice recommendations into ChatGPT and Codex.",
   "author": {
     "name": "ProSocial",
@@ -23,16 +23,16 @@
   "mcpServers": "./.mcp.codex.json",
   "interface": {
     "displayName": "ProSocial",
-    "shortDescription": "Your research-backed people skills layer",
-    "longDescription": "ProSocial brings Science of People's behavioral research and your calibrated People Skills Index (PSI) right into ChatGPT. Take the five-part PSI right in the chat to see how you read people, sound, write, and come across. Score draft emails, Slack notes, or messages on Warmth & Competence with a visual matrix card, and rewrite them in your own voice. Run a 7-second First-Impression Twin audit on your bio, website, or pitch opener, or build an ethical pre-meeting brief from public bios before an interview or client call. Pull from Science of People's research corpus, browse 3,765 curated conversation starters across 19 situations, try Living Behavioral Lab micro-experiments, sync your active communication goals, and find voice roleplays or certified People Coaches when you want to rehearse aloud. The PSI measures trainable people skills, not personality.",
+    "shortDescription": "See how you come across",
+    "longDescription": "Find out how you come across, and fix it before you hit send. Paste an email, text or bio and see whether it reads as warm, capable, both or neither. Then get a rewrite that still sounds like you.\n\nPrepare for a hard conversation, an interview or a first meeting. Pick from thousands of conversation starters when you don't know what to say.\n\nWant the full picture? Take the People Skills Index to see how you read people, sound, write and come across.\n\nBuilt on Science of People's research and Vanessa Van Edwards' work on warmth and competence.",
     "developerName": "ProSocial",
     "category": "Productivity",
     "capabilities": [
-      "People Skills Index",
-      "Warmth & Competence draft checks & rewrites",
-      "First-Impression Twin & pre-meeting briefs",
-      "Science of People tactics & conversation starters",
-      "Behavioral Lab & goals sync"
+      "Message checks and rewrites in your voice",
+      "First-impression checks for bios and websites",
+      "Prep for meetings and hard conversations",
+      "Conversation starters and small experiments to try",
+      "People Skills Index, goals, courses and coaches"
     ],
     "websiteURL": "https://app.tryprosocial.com",
     "supportURL": "https://support.tryprosocial.com",
@@ -40,10 +40,9 @@
     "termsOfServiceURL": "https://tryprosocial.com/terms/",
     "logo": "./assets/prosocial-logo.png",
     "defaultPrompt": [
-      "Help me take my People Skills Index.",
-      "Check this draft for warmth and competence and rewrite it in my voice.",
-      "Audit my LinkedIn bio for a strong 7-second first impression.",
-      "Prep me for a hard conversation with my manager using Science of People tactics and my ProSocial profile."
+      "Does this email sound too cold? Check it and rewrite it in my voice.",
+      "What first impression does my LinkedIn bio make?",
+      "Help me prepare for a hard conversation with my manager."
     ],
     "brandColor": "#D65A3A"
   }
