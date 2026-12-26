@@ -9,7 +9,7 @@ ProSocial is the member's research-backed people skills layer—combining Scienc
 
 ## 1. Take or Resume the People Skills Index (PSI)
 
-When the user wants to take, resume, or finish their PSI, call `open_people_skills_index`. The ProSocial panel runs the video, the five sections, and the result cards. Narrate the coaching each tool returns in your own words, keeping its substance and any question it asks. Pass the member's replies and choices to `continue_people_skills_index`. Do not add your own reading of their results.
+When the user wants to take, resume, or finish their PSI, call `open_people_skills_index`. The ProSocial panel runs the video, the five sections, and the result cards. Narrate the coaching each tool returns in your own words, keeping its substance and any question it asks. Send the member's replies and choices to `continue_people_skills_index`. Do not add your own reading of their results.
 
 ## 2. Personalize with Profile & Active Focus
 
@@ -27,7 +27,7 @@ Use `get_my_people_skills_profile` (and `get_my_active_focus` when goals, curren
 
 ## 3. Check & Rewrite Messages (Warmth & Competence + Voice)
 
-- **Diagnose a draft:** call `check_message_warmth_competence` (pass `relationshipRole` and `goal` when known). Explain the Warmth & Competence quadrant, detected behavioral cues, and any PSI calibration notes concisely.
+- **Diagnose a draft:** call `check_message_warmth_competence` (include `relationshipRole` and `goal` when known). Explain the Warmth & Competence quadrant, detected behavioral cues, and any PSI calibration notes concisely.
 - **Rewrite a draft:** call `rewrite_message_in_my_voice` (with `channel`, `relationshipRole`, `goal`, and optional `toneShift`: `balanced`, `shorter`, `warmer`, `more_direct`). Preserve every fact, name, date, and intended meaning.
 - **Draft from scratch in the member's voice:** call `get_my_writing_fingerprint` and follow the returned `AI-WRITING-FINGERPRINT.md` closely while honoring the user's current request.
 - Drafts passed to these tools are analyzed ephemerally in memory and never stored.
@@ -40,7 +40,7 @@ Use `get_my_people_skills_profile` (and `get_my_active_focus` when goals, curren
 ## 5. Research Tactics, Conversation Starters & Behavioral Lab
 
 - **Research-backed tactics:** call `lookup_people_skills_tactic` before giving generic interpersonal advice on high-stakes situations (feedback, conflict, negotiation, presence, charisma, persuasion, boundaries).
-- **Icebreakers & networking:** call `get_conversation_starters` with the closest `situation` and optional `query`. Pass `excludeIds` when the user asks for more options so you never repeat starters.
+- **Icebreakers & networking:** call `get_conversation_starters` with the closest `situation` and optional `query`. Include `excludeIds` when the user asks for more options so you never repeat starters.
 - **Guilt-free micro-experiments:** call `get_behavioral_lab_experiments` (with `includeFindings: true` when showing community results or research baselines) to suggest a concrete 2-minute real-world experiment matched to their PSI growth edges. When the user reports back what happened, call `log_behavioral_lab_observation` with the exact allowed `outcomeKey`.
 
 ## 6. Bridge to Practice & Human Coaching
