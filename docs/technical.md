@@ -15,7 +15,7 @@ The plugin adds one skill, `personalize-with-prosocial`, and connects the authen
 - `get_my_active_focus` — read-only; returns active People Skills goals, current Skill Pack progress (titles and step counts only, no private transcripts), and 14-day aggregate Chrome extension drafting patterns (zero draft text). Honors **Share with AI apps**.
 - `save_people_skills_goal` — creates, refines, achieves, or shelves one of the member's own People Skills goals (max 5 active, no due dates or commitment tracking). Honors **Share with AI apps**.
 
-### Active Social Intelligence (Full ProSocial Membership)
+### Active Social Intelligence (monthly free allowance; no monthly cap with full ProSocial membership)
 - `lookup_people_skills_tactic` — searches Science of People's proprietary research corpus (`SOP_CORPUS`) and returns up to 6 bounded passages. Read-only and stateless.
 - `check_message_warmth_competence` — evaluates a draft on Warmth & Competence, flags allowlisted behavioral signals, adds optional PSI growth-edge hints, and renders the interactive 2×2 matrix MCP App card (`ui://prosocial/warmth-competence-card-v1.html`). Ephemeral in memory; never stored or logged. Rate-limited to 15/min.
 - `rewrite_message_in_my_voice` — rewrites a draft for Warmth & Competence (`channel`, `relationshipRole`, `goal`, `toneShift`) applying the member's shared Writing Fingerprint and optional PSI hints, and renders the Warmth & Competence MCP App card. Ephemeral; never stored or logged. Rate-limited to 15/min.
@@ -62,7 +62,13 @@ All tools act strictly for the connected member. No tool can select another user
 - Claude Code 2.1.239 or later is required for the packaged OAuth settings.
 - Local Claude Code uses `http://localhost:52991/callback` (port 52991 must be free during sign-in).
 - Claude web/desktop use Anthropic's cloud OAuth callback; Claude Code cloud sessions require adding ProSocial as a Claude connector first.
-- Public OAuth 2.1 authorization code + PKCE (no client secret), requesting only `openid` and `people_skills:read`. Browser cookies, ProSocial API keys, user IDs, and profile IDs are never accepted.
+- Public OAuth 2.1 authorization code + PKCE (no client secret), requesting `openid` and `people_skills:read` for baseline access. Browser cookies, ProSocial API keys, user IDs, and profile IDs are never accepted.
+
+### Practice enrollment
+
+`enroll_in_skill_pack` adds the chosen course to the connected member’s Library. It requires the additional OAuth scope `practice:enroll`. The result links to the course or, when payment is required, the offer page. The member starts practice or completes checkout in ProSocial.
+
+Configure `practice:enroll` as an advertised Clerk custom scope and allow the intended clients to request it. Keep the existing default scopes for dynamic clients. A client that already holds a baseline token gets a 403 scope challenge when it first requests enrollment.
 
 ## Security and Data Controls
 
