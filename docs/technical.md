@@ -68,8 +68,6 @@ All tools act strictly for the connected member. No tool can select another user
 
 `enroll_in_skill_pack` adds the chosen course to the connected member’s Library. It requires the additional OAuth scope `practice:enroll`. The result links to the course or, when payment is required, the offer page. The member starts practice or completes checkout in ProSocial.
 
-Configure `practice:enroll` as an advertised Clerk custom scope and allow the intended clients to request it. Keep the existing default scopes for dynamic clients. A client that already holds a baseline token gets a 403 scope challenge when it first requests enrollment.
-
 ## Security and Data Controls
 
 - **People Skills profile sharing (`Share with AI apps` in Settings):** turning it off immediately blocks PSI reads, PSI sessions, active focus/goal sync, and PSI personalization overlays.
