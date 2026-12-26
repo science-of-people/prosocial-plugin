@@ -3,7 +3,7 @@
   "name": "prosocial",
   "displayName": "ProSocial",
   "version": "1.0.2",
-  "description": "See how you come across, and fix it before you hit send. Check and rewrite messages in your own voice, see the first impression you make, prepare for hard conversations, and take the free People Skills Index.",
+  "description": "Bring your People Skills Index and writing style straight into Claude. Score messages on warmth and competence, rewrite drafts in your own voice, and prep for upcoming meetings.",
   "icon": "./assets/prosocial-logo.png",
   "author": {
     "name": "ProSocial",

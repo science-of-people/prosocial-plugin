@@ -1,16 +1,16 @@
 # ProSocial
 
-**See how you come across to the people who matter, and fix it before you hit send.**
+**Build the human edge only you can bring.**
 
-Paste an email, text or bio and see whether it reads as warm, capable, both or neither. Then get a rewrite that still sounds like you.
+Bring your People Skills Index and writing style straight into Claude.
 
-- **Check a message before you send it.** Find out if it sounds too cold, too soft or unclear, and get a better version in your own voice.
-- **See the first impression you make.** Check your bio, website or opening line the way a stranger would read it.
-- **Prepare for the conversation you're dreading.** Get help with a hard talk, an interview or meeting someone new.
-- **Never run out of things to say.** Pick from thousands of conversation starters, or try a two-minute experiment in real life.
-- **Get the full picture.** Take the free People Skills Index to see how you read people, sound, write and come across.
+- **Check your tone before you hit send.** Score messages on warmth and competence, and rewrite drafts in your own voice.
+- **Audit your seven-second impression.** Share your bio, website or pitch to see how a stranger reads you.
+- **Walk into every important conversation prepared.** Prep for upcoming meetings with public counterpart briefs, and pull Science of People tactics and conversation starters.
+- **See your real blind spots.** The free People Skills Index compares how you think you come across with what you actually do across seven trainable skills.
+- **Keep your goals synced.** Your People Skills goals stay up to date between Claude and ProSocial.
 
-Built on Science of People's research and Vanessa Van Edwards' work on warmth and competence.
+Built from nearly two decades of teaching people skills.
 
 ## Try asking
 
